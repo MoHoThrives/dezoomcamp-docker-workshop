@@ -1,0 +1,20 @@
+[project]
+name = "dezoomcamp-docker-workshop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mohanad Osman", email = "34104848+MoHoThrives@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.0.5",
+    "pyarrow>=25.0.0",
+]
+
+[project.scripts]
+dezoomcamp-docker-workshop = "dezoomcamp_docker_workshop:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
